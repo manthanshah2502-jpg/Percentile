@@ -1,0 +1,18 @@
+{
+  "name": "JEE Percentile Shortcut",
+  "short_name": "JEE Percentile",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "description": "Quickly ask ChatGPT for a JEE Main percentile estimate.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

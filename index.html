@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Quickly ask ChatGPT for a JEE Main percentile estimate.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <title>JEE Percentile Shortcut</title>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="mark">J</div>
+      <div>
+        <p class="eyebrow">CHATGPT QUICK LAUNCHER</p>
+        <h1>JEE Percentile</h1>
+        <p class="sub">Enter your paper details. ChatGPT will open a fresh conversation with your question ready.</p>
+      </div>
+    </header>
+
+    <form id="jeeForm">
+      <label for="year">Exam year</label>
+      <select id="year" required>
+        <option value="2026">2026</option>
+        <option value="2025" selected>2025</option>
+      </select>
+
+      <label for="date">Exam date</label>
+      <input id="date" type="number" min="1" max="31" value="7" required>
+
+      <label for="month">Month</label>
+      <select id="month" required>
+        <option value="January">January</option>
+        <option value="February">February</option>
+        <option value="March">March</option>
+        <option value="April" selected>April</option>
+      </select>
+
+      <label for="session">Session</label>
+      <select id="session" required>
+        <option value="Session 1">Session 1</option>
+        <option value="Session 2" selected>Session 2</option>
+      </select>
+
+      <label for="shift">Shift</label>
+      <select id="shift" required>
+        <option value="Morning shift">Morning shift</option>
+        <option value="Evening shift">Evening shift</option>
+      </select>
+
+      <label for="marks">Your marks (out of 300)</label>
+      <input id="marks" type="number" min="0" max="300" step="1" placeholder="e.g. 255" required>
+
+      <button type="submit">Ask ChatGPT <span aria-hidden="true">↗</span></button>
+      <p class="note">This opens a new ChatGPT conversation. Depending on ChatGPT's link behavior, the question may appear pre-filled and you may need to tap Send.</p>
+    </form>
+
+    <button id="install" class="install" hidden>Add to Home Screen</button>
+    <p id="status" class="status" role="status"></p>
+    <footer>Made for quick JEE Main percentile estimates</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
